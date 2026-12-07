@@ -1,6 +1,6 @@
 # Two-wave mediation: population-bias analyses
 
-This repository evaluates ANCOVA, naive, Change(F), and Change(D) estimators using exact population covariances. It enumerates coefficient grids; it does not simulate finite samples. Change(A) is not included.
+This repository evaluates ANCOVA, naive, Change(F), and Change(D) estimators using exact population covariances. It enumerates coefficient grids; it does not simulate finite samples. 
 
 ## Requirements
 
