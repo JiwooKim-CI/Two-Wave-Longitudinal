@@ -64,6 +64,4 @@ Repeat the same command to resume. Main checkpoints are saved after each beta bl
 
 Optional settings: `R_THREADS` (default 1), `CT_DEPARTURES` (zeta3 departure list), `DRAW_PLOTS=TRUE`. Font availability is platform dependent. Existing numerical results remain valid when only figure formatting is changed.
 
-## Validation and scope
 
-Three-point diagnostic execution and restart are checked locally. Existing estimator formulas and seven-point grid values are preserved from the supplied source scripts. Main sensitivity now perturbs zeta3, not delta4. The seven-point integrated pipeline has not been run end-to-end as part of packaging. Nine-point results must not be claimed without running and checking that grid.
